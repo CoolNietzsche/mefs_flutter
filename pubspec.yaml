@@ -1,0 +1,77 @@
+name: mefs
+description: MEFS - Mobile ERP Frontend System for Odoo Integration
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Odoo JSON-RPC client
+  flutter_odoo_rpc: ^0.6.0
+  
+  # State management
+  provider: ^6.1.1
+  
+  # Secure storage for credentials
+  flutter_secure_storage: ^9.0.0
+  
+  # HTTP client
+  http: ^1.1.0
+  
+  # JSON serialization
+  json_annotation: ^4.8.1
+  
+  # UI utilities
+  flutter_spinkit: ^5.2.0
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+  
+  # Connectivity
+  connectivity_plus: ^5.0.2
+  
+  # Local storage for session
+  shared_preferences: ^2.2.2
+  
+  # Splash screen
+  flutter_native_splash: ^2.3.6
+  
+  # App icon
+  flutter_launcher_icons: ^0.13.1
+  equatable: ^2.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.3
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+
+# Flutter Launcher Icons configuration
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icons/app_icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#0A1F44"
+  adaptive_icon_foreground: "assets/icons/app_icon_foreground.png"
+
+# Flutter Native Splash configuration
+flutter_native_splash:
+  color: "#0A1F44"
+  image: assets/images/splash_logo.png
+  android: true
+  ios: true
+  android_gravity: center
+  ios_content_mode: center
+  fullscreen: true

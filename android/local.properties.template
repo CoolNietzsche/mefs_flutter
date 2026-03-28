@@ -1,0 +1,9 @@
+# This file is a template for local.properties
+# Copy this file to local.properties and update the paths
+
+# Flutter SDK location
+# Update this path to your Flutter SDK installation
+flutter.sdk=/path/to/flutter
+
+# Android SDK location (optional, usually auto-detected)
+# sdk.dir=/path/to/android/sdk
